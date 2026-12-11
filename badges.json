@@ -1,41 +1,4 @@
 {
   "formatVersion": 2,
-  "badges": [
-    {
-      "id": "tcfwusa7",
-      "name": "Top 100",
-      "description": "Top 100",
-      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/tcfwusa7.gif",
-      "users": [
-        "1067047334581637152"
-      ]
-    },
-    {
-      "id": "muzm7791",
-      "name": "bhz.ltc",
-      "description": "bhz.ltc",
-      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/muzm7791.gif",
-      "users": [
-        "1067047334581637152"
-      ]
-    },
-    {
-      "id": "1uqv73ez",
-      "name": "skull camel !",
-      "description": "skull camel !",
-      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/1uqv73ez.png",
-      "users": [
-        "1067047334581637152"
-      ]
-    },
-    {
-      "id": "5bue4umd",
-      "name": "Himura",
-      "description": "Himura",
-      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/5bue4umd.png",
-      "users": [
-        "279525668507615233"
-      ]
-    }
-  ]
+  "badges": []
 }
