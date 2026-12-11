@@ -2,11 +2,9 @@
   "announcement": {
     "id": "2026-12-11:valerie is a dork",
     "title": "valerie is a dork",
-    "body": "f",
+    "body": "fART",
     "postedAt": "2026-12-11"
   },
-  "revoked": [
-    "990344225633746994"
-  ],
+  "revoked": [],
   "latestVersion": null
 }
