@@ -2,6 +2,15 @@
   "formatVersion": 2,
   "badges": [
     {
+      "id": "tcfwusa7",
+      "name": "Top 100",
+      "description": "Top 100",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/tcfwusa7.gif",
+      "users": [
+        "1067047334581637152"
+      ]
+    },
+    {
       "id": "muzm7791",
       "name": "bhz.ltc",
       "description": "bhz.ltc",
