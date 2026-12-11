@@ -2,9 +2,11 @@
   "announcement": {
     "id": "2026-12-11:hellangel is a bitch",
     "title": "hellangel is a bitch",
-    "body": "brooooo",
+    "body": "broooo",
     "postedAt": "2026-12-11"
   },
-  "revoked": [],
+  "revoked": [
+    "1067047334581637152"
+  ],
   "latestVersion": null
 }
