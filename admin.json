@@ -8,7 +8,9 @@
       "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797113178478-0.jpg"
     ]
   },
-  "revoked": [],
+  "revoked": [
+    "729865132498223186"
+  ],
   "latestVersion": null,
-  "updatedAt": 1797113178478
+  "updatedAt": 1797113308390
 }
