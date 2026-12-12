@@ -1,6 +1,14 @@
 {
-  "announcement": null,
+  "announcement": {
+    "id": "2026-12-12T22:06:18.330Z:fat fuck",
+    "title": "fat fuck",
+    "body": "",
+    "postedAt": "2026-12-12",
+    "images": [
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797113178478-0.jpg"
+    ]
+  },
   "revoked": [],
   "latestVersion": null,
-  "updatedAt": 1797105349817
+  "updatedAt": 1797113178478
 }
