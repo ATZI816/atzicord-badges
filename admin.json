@@ -1,14 +1,17 @@
 {
   "announcement": {
-    "id": "2026-12-12T22:54:03.917Z:",
+    "id": "2026-12-12T22:54:34.516Z:",
     "title": "",
     "body": "g",
     "postedAt": "2026-12-12",
     "images": [
-      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797114171125-0.png"
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797114171125-0.png",
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797116074632-1.png",
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797116074632-2.png",
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797116074632-3.png"
     ]
   },
   "revoked": [],
   "latestVersion": null,
-  "updatedAt": 1797116044050
+  "updatedAt": 1797116074630
 }
