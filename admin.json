@@ -1,8 +1,8 @@
 {
   "announcement": {
-    "id": "2026-12-12T22:43:56.438Z:",
+    "id": "2026-12-12T22:46:50.068Z:",
     "title": "",
-    "body": "mugsy is here run",
+    "body": "",
     "postedAt": "2026-12-12",
     "images": [
       "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797114171125-0.png"
@@ -10,5 +10,5 @@
   },
   "revoked": [],
   "latestVersion": null,
-  "updatedAt": 1797115436613
+  "updatedAt": 1797115610216
 }
