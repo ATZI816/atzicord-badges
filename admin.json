@@ -1,8 +1,8 @@
 {
   "announcement": {
-    "id": "2026-12-12T22:33:05.287Z:",
+    "id": "2026-12-12T22:37:56.603Z:",
     "title": "",
-    "body": "",
+    "body": "df",
     "postedAt": "2026-12-12",
     "images": [
       "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797114171125-0.png"
@@ -10,5 +10,5 @@
   },
   "revoked": [],
   "latestVersion": null,
-  "updatedAt": 1797114785442
+  "updatedAt": 1797115076716
 }
