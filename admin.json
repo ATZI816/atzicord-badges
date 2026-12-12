@@ -1,14 +1,14 @@
 {
   "announcement": {
-    "id": "2026-12-12T22:22:20.278Z:",
-    "title": "",
+    "id": "2026-12-12T22:22:50.995Z:fat dog",
+    "title": "fat dog",
     "body": "",
     "postedAt": "2026-12-12",
     "images": [
-      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797114140429-0.png"
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797114171125-0.png"
     ]
   },
   "revoked": [],
   "latestVersion": null,
-  "updatedAt": 1797114140429
+  "updatedAt": 1797114171125
 }
