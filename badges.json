@@ -1,4 +1,59 @@
 {
   "formatVersion": 2,
-  "badges": []
+  "badges": [
+    {
+      "id": "xqos9mee",
+      "name": "King",
+      "description": "King",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/xqos9mee.webp",
+      "users": [
+        "279525668507615233"
+      ]
+    },
+    {
+      "id": "n0l0j5rl",
+      "name": "Meow",
+      "description": "Meow",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/n0l0j5rl.png",
+      "users": [
+        "279525668507615233"
+      ]
+    },
+    {
+      "id": "e4x2v30v",
+      "name": "Himura",
+      "description": "Himura",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/e4x2v30v.png",
+      "users": [
+        "279525668507615233"
+      ]
+    },
+    {
+      "id": "x18p3ucd",
+      "name": "Snoozin",
+      "description": "Snoozin",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/x18p3ucd.webp",
+      "users": [
+        "279525668507615233"
+      ]
+    },
+    {
+      "id": "leunsbzc",
+      "name": "Speaker",
+      "description": "Speaker",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/leunsbzc.png",
+      "users": [
+        "279525668507615233"
+      ]
+    },
+    {
+      "id": "kri5aoo7",
+      "name": "Cute",
+      "description": "Cute",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/kri5aoo7.png",
+      "users": [
+        "279525668507615233"
+      ]
+    }
+  ]
 }
