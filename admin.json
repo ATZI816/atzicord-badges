@@ -1,11 +1,11 @@
 {
   "announcement": {
-    "id": "2026-12-13T21:47:04.143Z:",
-    "title": "",
-    "body": "",
+    "id": "2026-12-13T21:50:03.161Z:Mugsy",
+    "title": "Mugsy",
+    "body": "Hello my name is mugsy known as atzis dog. It is a genuine pleasure to meet you today. Welcome to atzicord, brother 👌",
     "postedAt": "2026-12-13",
     "images": [
-      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797198424263-0.jpg"
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797198603321-0.png"
     ]
   },
   "revoked": [
@@ -15,5 +15,5 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming) + smoothtyping plugin fixed"
   },
-  "updatedAt": 1797198424262
+  "updatedAt": 1797198603320
 }
