@@ -11,6 +11,9 @@
   "revoked": [
     "1455374143007621364"
   ],
-  "latestVersion": null,
-  "updatedAt": 1797135305016
+  "latestVersion": {
+    "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
+    "message": "everyone update badges are fixed and a few new features (android/iphone version coming)"
+  },
+  "updatedAt": 1797170737369
 }
