@@ -1,8 +1,8 @@
 {
   "announcement": {
-    "id": "2026-12-13T14:27:45.934Z:",
+    "id": "2026-12-13T14:28:07.273Z:",
     "title": "",
-    "body": "fart",
+    "body": "hi",
     "postedAt": "2026-12-13",
     "images": [
       "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797134324406-0.webp"
@@ -15,5 +15,5 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming)"
   },
-  "updatedAt": 1797172066045
+  "updatedAt": 1797172087403
 }
