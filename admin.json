@@ -1,7 +1,7 @@
 {
   "announcement": {
-    "id": "2026-12-13T15:43:12.272Z:",
-    "title": "",
+    "id": "2026-12-13T16:49:53.641Z:His name is mugsy!",
+    "title": "His name is mugsy!",
     "body": "",
     "postedAt": "2026-12-13",
     "images": [
@@ -15,5 +15,5 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming) + smoothtyping plugin fixed"
   },
-  "updatedAt": 1797176592407
+  "updatedAt": 1797180593798
 }
