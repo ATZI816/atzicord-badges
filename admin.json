@@ -1,11 +1,11 @@
 {
   "announcement": {
-    "id": "2026-12-14T00:47:05.489Z:",
+    "id": "2026-12-14T00:47:23.388Z:",
     "title": "",
-    "body": "hi.",
+    "body": "",
     "postedAt": "2026-12-14",
     "images": [
-      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797205395424-0.jpg"
+      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797209243673-0.png"
     ]
   },
   "revoked": [
@@ -15,5 +15,5 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming) + smoothtyping plugin fixed"
   },
-  "updatedAt": 1797209225631
+  "updatedAt": 1797209243672
 }
