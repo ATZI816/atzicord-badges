@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "id": "1797378377863:overlay",
+      "targetUserIds": [
+        "426180596042039315"
+      ],
+      "kind": "overlay",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797378372627-bsdfgsdfkgf.gif",
+      "caption": "DONT TALK SHIT ABOUT ME",
+      "duration": 10,
+      "postedAt": 1797378377863
+    },
+    {
       "id": "1797377470215:sound",
       "targetUserIds": [
         "426180596042039315"
@@ -35,5 +46,5 @@
       "postedAt": 1797377438878
     }
   ],
-  "updatedAt": 1797377470516
+  "updatedAt": 1797378378081
 }
