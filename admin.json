@@ -15,51 +15,6 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming) + smoothtyping plugin fixed"
   },
-  "pranks": [
-    {
-      "id": "1797308819424:overlay",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "overlay",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
-      "caption": "hello my name is mugsy!",
-      "duration": 10,
-      "postedAt": 1797308819424
-    },
-    {
-      "id": "1797308787188:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308781568-burp-fart.wav",
-      "volume": 0.75,
-      "duration": 5,
-      "postedAt": 1797308787188
-    },
-    {
-      "id": "1797308736817:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.75,
-      "duration": 5,
-      "postedAt": 1797308736817
-    },
-    {
-      "id": "1797308726133:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.75,
-      "duration": 5,
-      "postedAt": 1797308726133
-    }
-  ],
-  "updatedAt": 1797308819625
+  "pranks": [],
+  "updatedAt": 1797308911948
 }
