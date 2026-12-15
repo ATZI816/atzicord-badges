@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "id": "1797377398631:sound",
+      "targetUserIds": [
+        "426180596042039315"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308781568-burp-fart.wav",
+      "volume": 0.75,
+      "duration": 10,
+      "postedAt": 1797377398631
+    },
+    {
       "id": "1797377370057:sound",
       "targetUserIds": [
         "426180596042039315"
@@ -55,5 +66,5 @@
       "postedAt": 1797376939937
     }
   ],
-  "updatedAt": 1797377370196
+  "updatedAt": 1797377398805
 }
