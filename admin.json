@@ -17,16 +17,6 @@
   },
   "pranks": [
     {
-      "id": "1797314076938:sound",
-      "targetUserIds": [
-        "410923879226146818"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.5,
-      "postedAt": 1797314076938
-    },
-    {
       "id": "1797314064267:sound",
       "targetUserIds": [
         "1054897519819247626"
@@ -58,5 +48,5 @@
       "postedAt": 1797309090925
     }
   ],
-  "updatedAt": 1797376923191
+  "updatedAt": 1797376925250
 }
