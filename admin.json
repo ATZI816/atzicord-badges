@@ -1,12 +1,9 @@
 {
   "announcement": {
-    "id": "2026-12-15T05:55:00.529Z:",
-    "title": "",
-    "body": "hello welcome to atzicord 👌",
-    "postedAt": "2026-12-15",
-    "images": [
-      "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/announcements/1797294410018-0.png"
-    ]
+    "id": "2026-12-15T23:29:04.594Z:can u dorks update to atzicord v1.0.21 ",
+    "title": "can u dorks update to atzicord v1.0.21 pls theres new features",
+    "body": "1.0.21: AtziCrypt, QuestOrbs, 20 new plugins, new badges.\n\nget it from github dorks",
+    "postedAt": "2026-12-15"
   },
   "revoked": [
     "1455374143007621364"
@@ -47,5 +44,5 @@
       "postedAt": 1797376939937
     }
   ],
-  "updatedAt": 1797377029568
+  "updatedAt": 1797377344779
 }
