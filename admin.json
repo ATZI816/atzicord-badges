@@ -17,6 +17,17 @@
   },
   "pranks": [
     {
+      "id": "1797308819424:overlay",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "overlay",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
+      "caption": "hello my name is mugsy!",
+      "duration": 10,
+      "postedAt": 1797308819424
+    },
+    {
       "id": "1797308787188:sound",
       "targetUserIds": [
         "990344225633746994"
@@ -50,5 +61,5 @@
       "postedAt": 1797308726133
     }
   ],
-  "updatedAt": 1797308787373
+  "updatedAt": 1797308819625
 }
