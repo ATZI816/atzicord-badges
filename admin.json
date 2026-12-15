@@ -13,7 +13,7 @@
   ],
   "latestVersion": {
     "hash": "a8f4651",
-    "message": "1.0.21 is out - AtziCrypt encrypted messages, QuestOrbs, GameBadgeBooster, 20 new plugins (VoiceLeveler, FastRender, PluginHub, SelfDestruct, PrevNames and more), new Void/Gifting/Meadow badges. Grab it from atzi or run AtzicordSetup.exe."
+    "message": "badgefarmer, basically farms game hours and streaming badge. many more features coming + general improvments."
   },
   "pranks": [
     {
@@ -58,5 +58,5 @@
       "postedAt": 1797309090925
     }
   ],
-  "updatedAt": 1797314875561
+  "updatedAt": 1797318104007
 }
