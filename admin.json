@@ -15,16 +15,6 @@
     "hash": "a8f4651",
     "message": "badgefarmer, basically farms game hours and streaming badge. many more features coming + general improvments."
   },
-  "pranks": [
-    {
-      "id": "1797309090925:overlay",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "overlay",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
-      "postedAt": 1797309090925
-    }
-  ],
-  "updatedAt": 1797376931183
+  "pranks": [],
+  "updatedAt": 1797376933159
 }
