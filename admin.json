@@ -15,27 +15,6 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming) + smoothtyping plugin fixed"
   },
-  "pranks": [
-    {
-      "id": "1797308631291:overlay",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "overlay",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
-      "postedAt": 1797308631291
-    },
-    {
-      "id": "1797301651369:overlay",
-      "targetUserIds": [
-        "279525668507615233"
-      ],
-      "kind": "overlay",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
-      "caption": "hi",
-      "duration": 5,
-      "postedAt": 1797301651369
-    }
-  ],
-  "updatedAt": 1797308631427
+  "pranks": [],
+  "updatedAt": 1797308643835
 }
