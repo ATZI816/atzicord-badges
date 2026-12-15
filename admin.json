@@ -15,6 +15,17 @@
     "hash": "a8f4651",
     "message": "badgefarmer, basically farms game hours and streaming badge. many more features coming + general improvments."
   },
-  "pranks": [],
-  "updatedAt": 1797376933159
+  "pranks": [
+    {
+      "id": "1797376939937:sound",
+      "targetUserIds": [
+        "426180596042039315"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
+      "volume": 0.5,
+      "postedAt": 1797376939937
+    }
+  ],
+  "updatedAt": 1797376940074
 }
