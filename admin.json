@@ -17,6 +17,15 @@
   },
   "pranks": [
     {
+      "id": "1797308631291:overlay",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "overlay",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
+      "postedAt": 1797308631291
+    },
+    {
       "id": "1797301651369:overlay",
       "targetUserIds": [
         "279525668507615233"
@@ -28,5 +37,5 @@
       "postedAt": 1797301651369
     }
   ],
-  "updatedAt": 1797301651501
+  "updatedAt": 1797308631427
 }
