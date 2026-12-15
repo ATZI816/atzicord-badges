@@ -17,6 +17,17 @@
   },
   "pranks": [
     {
+      "id": "1797314064267:sound",
+      "targetUserIds": [
+        "1054897519819247626"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.5,
+      "duration": 5,
+      "postedAt": 1797314064267
+    },
+    {
       "id": "1797314054203:sound",
       "targetUserIds": [
         "1054897519819247626"
@@ -56,18 +67,7 @@
       "volume": 0.75,
       "duration": 5,
       "postedAt": 1797309035932
-    },
-    {
-      "id": "1797308942600:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.5,
-      "duration": 5,
-      "postedAt": 1797308942600
     }
   ],
-  "updatedAt": 1797314054428
+  "updatedAt": 1797314064499
 }
