@@ -15,6 +15,18 @@
     "hash": "721ad1bc4f01c8545bcd26be0faf633cbe34b36b",
     "message": "everyone update badges are fixed and a few new features (android/iphone version coming) + smoothtyping plugin fixed"
   },
-  "pranks": [],
-  "updatedAt": 1797308643835
+  "pranks": [
+    {
+      "id": "1797308726133:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.75,
+      "duration": 5,
+      "postedAt": 1797308726133
+    }
+  ],
+  "updatedAt": 1797308726307
 }
