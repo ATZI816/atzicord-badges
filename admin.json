@@ -14,6 +14,16 @@
   },
   "pranks": [
     {
+      "id": "1797394568777:overlay",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "overlay",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
+      "caption": "👍",
+      "postedAt": 1797394568777
+    },
+    {
       "id": "1797394558630:emojirain",
       "targetUserIds": [
         "990344225633746994"
@@ -53,17 +63,7 @@
       "caption": "valire is a dork",
       "duration": 10,
       "postedAt": 1797394186381
-    },
-    {
-      "id": "1797394174226:emojirain",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "emojirain",
-      "caption": "valire is a dork",
-      "duration": 10,
-      "postedAt": 1797394174226
     }
   ],
-  "updatedAt": 1797394558769
+  "updatedAt": 1797394568914
 }
