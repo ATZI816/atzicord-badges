@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "id": "1797394090059:shake",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "shake",
+      "duration": 10,
+      "postedAt": 1797394090059
+    },
+    {
       "id": "1797394076563:emojirain",
       "targetUserIds": [
         "990344225633746994"
@@ -51,18 +60,7 @@
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
       "caption": "tuff",
       "postedAt": 1797393645031
-    },
-    {
-      "id": "1797393619151:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.5,
-      "immediate": true,
-      "postedAt": 1797393619151
     }
   ],
-  "updatedAt": 1797394076815
+  "updatedAt": 1797394090301
 }
