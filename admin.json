@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "id": "1797394496642:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.75,
+      "immediate": true,
+      "postedAt": 1797394496642
+    },
+    {
       "id": "1797394460662:sound",
       "targetUserIds": [
         "990344225633746994"
@@ -52,17 +63,7 @@
       "kind": "shake",
       "duration": 10,
       "postedAt": 1797394090059
-    },
-    {
-      "id": "1797394076563:emojirain",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "emojirain",
-      "caption": "👌👌👌👌",
-      "duration": 10,
-      "postedAt": 1797394076563
     }
   ],
-  "updatedAt": 1797394460813
+  "updatedAt": 1797394496848
 }
