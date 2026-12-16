@@ -14,6 +14,16 @@
   },
   "pranks": [
     {
+      "id": "1797393645031:fakeCall",
+      "targetUserIds": [
+        "279525668507615233"
+      ],
+      "kind": "fakeCall",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
+      "caption": "tuff",
+      "postedAt": 1797393645031
+    },
+    {
       "id": "1797393619151:sound",
       "targetUserIds": [
         "990344225633746994"
@@ -52,17 +62,7 @@
       "caption": "hey my name is mugsy. atzis dog",
       "duration": 10,
       "postedAt": 1797381584784
-    },
-    {
-      "id": "1797381555432:sound",
-      "targetUserIds": [
-        "1388844075074977885"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
-      "volume": 0.75,
-      "postedAt": 1797381555432
     }
   ],
-  "updatedAt": 1797393619390
+  "updatedAt": 1797393645238
 }
