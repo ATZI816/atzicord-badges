@@ -14,6 +14,16 @@
   },
   "pranks": [
     {
+      "id": "1797389564098:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
+      "volume": 0.5,
+      "postedAt": 1797389564098
+    },
+    {
       "id": "1797381584784:overlay",
       "targetUserIds": [
         "1388844075074977885"
@@ -54,18 +64,7 @@
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308781568-burp-fart.wav",
       "volume": 0.5,
       "postedAt": 1797377470215
-    },
-    {
-      "id": "1797377438878:sound",
-      "targetUserIds": [
-        "426180596042039315"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
-      "volume": 0.75,
-      "duration": 10,
-      "postedAt": 1797377438878
     }
   ],
-  "updatedAt": 1797381584954
+  "updatedAt": 1797389564263
 }
