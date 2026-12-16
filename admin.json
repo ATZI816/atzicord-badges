@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "id": "1797381584784:overlay",
+      "targetUserIds": [
+        "1388844075074977885"
+      ],
+      "kind": "overlay",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797301624550-img-5567.png",
+      "caption": "hey my name is mugsy. atzis dog",
+      "duration": 10,
+      "postedAt": 1797381584784
+    },
+    {
       "id": "1797381555432:sound",
       "targetUserIds": [
         "1388844075074977885"
@@ -56,5 +67,5 @@
       "postedAt": 1797377438878
     }
   ],
-  "updatedAt": 1797381555789
+  "updatedAt": 1797381584954
 }
