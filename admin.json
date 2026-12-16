@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "id": "1797394460662:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308781568-burp-fart.wav",
+      "volume": 0.5,
+      "immediate": true,
+      "postedAt": 1797394460662
+    },
+    {
       "id": "1797394186381:emojirain",
       "targetUserIds": [
         "990344225633746994"
@@ -51,15 +62,7 @@
       "caption": "👌👌👌👌",
       "duration": 10,
       "postedAt": 1797394076563
-    },
-    {
-      "id": "1797394058143:spin",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "spin",
-      "postedAt": 1797394058143
     }
   ],
-  "updatedAt": 1797394186533
+  "updatedAt": 1797394460813
 }
