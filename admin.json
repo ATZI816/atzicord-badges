@@ -12,57 +12,6 @@
     "hash": "3548e7c",
     "message": "Atzicord 1.0.25 is out: the fake Nitro gift now uses Discord's real gift embed - real art, real countdown, real Accept button (which reveals the gift 'link expired'). Update when you feel like it."
   },
-  "pranks": [
-    {
-      "id": "1797461178303:spin",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "spin",
-      "duration": 10,
-      "postedAt": 1797461178303
-    },
-    {
-      "id": "1797460508802:phantomDings",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "phantomDings",
-      "duration": 30,
-      "postedAt": 1797460508802
-    },
-    {
-      "id": "1797460490138:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.75,
-      "immediate": true,
-      "postedAt": 1797460490138
-    },
-    {
-      "id": "1797395474447:fakeCall",
-      "targetUserIds": [
-        "279525668507615233"
-      ],
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "tuff",
-      "postedAt": 1797395474448
-    },
-    {
-      "id": "1797394724006:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.75,
-      "immediate": true,
-      "postedAt": 1797394724006
-    }
-  ],
-  "updatedAt": 1797461178449
+  "pranks": [],
+  "updatedAt": 1797462551450
 }
