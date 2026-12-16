@@ -2,6 +2,15 @@
   "formatVersion": 2,
   "badges": [
     {
+      "id": "fjhe7gbf",
+      "name": "nerd",
+      "description": "nerd",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/fjhe7gbf-1jsry93.png",
+      "users": [
+        "1388844075074977885"
+      ]
+    },
+    {
       "id": "m5ovw71n",
       "name": "Cool",
       "description": "Cool",
@@ -18,7 +27,8 @@
       "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/zn2twr7e-1kqdfs3.gif",
       "users": [
         "410923879226146818",
-        "1054897519819247626"
+        "1054897519819247626",
+        "1388844075074977885"
       ]
     },
     {
