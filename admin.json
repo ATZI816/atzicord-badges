@@ -14,6 +14,16 @@
   },
   "pranks": [
     {
+      "id": "1797394186381:emojirain",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "emojirain",
+      "caption": "valire is a dork",
+      "duration": 10,
+      "postedAt": 1797394186381
+    },
+    {
       "id": "1797394174226:emojirain",
       "targetUserIds": [
         "990344225633746994"
@@ -49,18 +59,7 @@
       ],
       "kind": "spin",
       "postedAt": 1797394058143
-    },
-    {
-      "id": "1797393805593:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
-      "volume": 0.5,
-      "immediate": true,
-      "postedAt": 1797393805593
     }
   ],
-  "updatedAt": 1797394174405
+  "updatedAt": 1797394186533
 }
