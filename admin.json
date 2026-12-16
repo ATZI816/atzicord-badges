@@ -9,8 +9,8 @@
     "1455374143007621364"
   ],
   "latestVersion": {
-    "hash": "ed75bea",
-    "message": "Atzicord 1.0.23 is out: the fake call got a pixel-perfect remake and four new trolls joined the arsenal (fake crash, fake Nitro gift, mirror mode, phantom pings). Update when you feel like it."
+    "hash": "455b9e2",
+    "message": "Atzicord 1.0.24 is out: troll endings are cleaner now (pranks just end realistically, no more goofy reveal by default) and fake calls can ignore the Answer button for up to 45 seconds. Update when you feel like it."
   },
   "pranks": [
     {
