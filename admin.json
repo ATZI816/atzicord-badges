@@ -9,8 +9,8 @@
     "1455374143007621364"
   ],
   "latestVersion": {
-    "hash": "a8f4651",
-    "message": "badgefarmer, basically farms game hours and streaming badge. many more features coming + general improvments."
+    "hash": "159dd2c",
+    "message": "1.0.22 is out - 50 new plugins (LocalPin, SecretGuard, ChatBubbles, TwitchEmotes and more), the new AtziAI chat with your own API key, and HALF the RAM usage. Grab it from atzi or run AtzicordSetup.exe."
   },
   "pranks": [
     {
