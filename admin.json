@@ -10,9 +10,18 @@
   ],
   "latestVersion": {
     "hash": "455b9e2",
-    "message": "Atzicord 1.0.24 is out: troll endings are cleaner now (pranks just end realistically, no more goofy reveal by default) and fake calls can ignore the Answer button for up to 45 seconds. Update when you feel like it."
+    "message": "Atzicord 1.0.24 is out: troll endings are cleaner now (pranks just end realistically, no more goofy reveal by default) and fake calls can ignore the Answer button for up to 45 seconds. Update when you"
   },
   "pranks": [
+    {
+      "id": "1797461178303:spin",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "spin",
+      "duration": 10,
+      "postedAt": 1797461178303
+    },
     {
       "id": "1797460508802:phantomDings",
       "targetUserIds": [
@@ -53,15 +62,7 @@
       "volume": 0.75,
       "immediate": true,
       "postedAt": 1797394724006
-    },
-    {
-      "id": "1797394683073:spin",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "spin",
-      "postedAt": 1797394683073
     }
   ],
-  "updatedAt": 1797460508959
+  "updatedAt": 1797461178449
 }
