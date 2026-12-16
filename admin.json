@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "id": "1797393619151:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.5,
+      "immediate": true,
+      "postedAt": 1797393619151
+    },
+    {
       "id": "1797393605726:shake",
       "targetUserIds": [
         "990344225633746994"
@@ -51,18 +62,7 @@
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
       "volume": 0.75,
       "postedAt": 1797381555432
-    },
-    {
-      "id": "1797378377863:overlay",
-      "targetUserIds": [
-        "426180596042039315"
-      ],
-      "kind": "overlay",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797378372627-bsdfgsdfkgf.gif",
-      "caption": "DONT TALK SHIT ABOUT ME",
-      "duration": 10,
-      "postedAt": 1797378377863
     }
   ],
-  "updatedAt": 1797393605891
+  "updatedAt": 1797393619390
 }
