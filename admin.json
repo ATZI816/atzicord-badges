@@ -14,6 +14,16 @@
   },
   "pranks": [
     {
+      "id": "1797394076563:emojirain",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "emojirain",
+      "caption": "👌👌👌👌",
+      "duration": 10,
+      "postedAt": 1797394076563
+    },
+    {
       "id": "1797394058143:spin",
       "targetUserIds": [
         "990344225633746994"
@@ -52,15 +62,7 @@
       "volume": 0.5,
       "immediate": true,
       "postedAt": 1797393619151
-    },
-    {
-      "id": "1797393605726:shake",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "shake",
-      "postedAt": 1797393605726
     }
   ],
-  "updatedAt": 1797394058357
+  "updatedAt": 1797394076815
 }
