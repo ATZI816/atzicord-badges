@@ -9,8 +9,8 @@
     "1455374143007621364"
   ],
   "latestVersion": {
-    "hash": "2c397a03623610d06c0c334cea48030481a2c4d8",
-    "message": "Atzicord 1.0.27 is out: pranks now wait until you're looking at Discord, so you won't miss them. Ask atzi for the update or grab it from the releases page."
+    "hash": "87885222864142aaa326b1b1285be1134b5b3605",
+    "message": "Atzicord 1.0.28 is out: much faster (no more background CPU burn, smooth clicks) and pranks now wait until you're looking at Discord. Ask atzi for the update or grab it from the releases page."
   },
   "pranks": [],
   "updatedAt": 1797547342700
