@@ -12,6 +12,16 @@
     "hash": "4d23cdd4c5d166e8940ac1eb8e8ae75edad09233",
     "message": "Atzicord 1.0.26 is out: new chaos pranks (physics mode, gravity, drunk, deep fried, Comic Sans, UwU, combos). Ask atzi for the update or grab it from the releases page."
   },
-  "pranks": [],
-  "updatedAt": 1797462551450
+  "pranks": [
+    {
+      "kind": "uwu",
+      "duration": 20,
+      "id": "1797469763709:uwu",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797469763709
+    }
+  ],
+  "updatedAt": 1797469763905
 }
