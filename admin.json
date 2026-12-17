@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "kind": "everyoneAtzi",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
+      "caption": "tuff",
+      "duration": 15,
+      "id": "1797469896858:everyoneAtzi",
+      "targetUserIds": [
+        "1582927451929976935"
+      ],
+      "postedAt": 1797469896858
+    },
+    {
       "kind": "mirror",
       "duration": 5,
       "id": "1797469861676:mirror",
@@ -41,5 +52,5 @@
       "postedAt": 1797469763709
     }
   ],
-  "updatedAt": 1797469861946
+  "updatedAt": 1797469897134
 }
