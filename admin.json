@@ -14,6 +14,18 @@
   },
   "pranks": [
     {
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.5,
+      "immediate": true,
+      "duration": 30,
+      "id": "1797482514185:sound",
+      "targetUserIds": [
+        "1388844075074977885"
+      ],
+      "postedAt": 1797482514185
+    },
+    {
       "kind": "physics",
       "duration": 20,
       "id": "1797471013387:physics",
@@ -50,16 +62,7 @@
         "1582927451929976935"
       ],
       "postedAt": 1797469861676
-    },
-    {
-      "kind": "uwu",
-      "duration": 20,
-      "id": "1797469824534:uwu",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797469824534
     }
   ],
-  "updatedAt": 1797471013544
+  "updatedAt": 1797482514383
 }
