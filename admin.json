@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "kind": "fakeNitro",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
+      "caption": "tuff",
+      "duration": 15,
+      "id": "1797639286421:fakeNitro",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797639286421
+    },
+    {
       "kind": "uwu",
       "duration": 20,
       "id": "1797639061186:uwu",
@@ -53,19 +64,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797631871141
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
-      "volume": 0.5,
-      "immediate": true,
-      "duration": 30,
-      "id": "1797630193681:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797630193681
     }
   ],
-  "updatedAt": 1797639061363
+  "updatedAt": 1797639286542
 }
