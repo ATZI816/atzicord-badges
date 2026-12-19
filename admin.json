@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "kind": "fakeCall",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
+      "caption": "dork",
+      "duration": 20,
+      "id": "1797640048328:fakeCall",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797640048328
+    },
+    {
       "kind": "mirror",
       "duration": 5,
       "id": "1797640022252:mirror",
@@ -48,16 +59,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797639581365
-    },
-    {
-      "kind": "uwu",
-      "duration": 20,
-      "id": "1797639322828:uwu",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797639322828
     }
   ],
-  "updatedAt": 1797640022389
+  "updatedAt": 1797640048525
 }
