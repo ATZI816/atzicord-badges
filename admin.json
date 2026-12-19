@@ -12,6 +12,16 @@
     "hash": "eab07533a1781d070be2f80454f6389d92c4f1b1",
     "message": "Atzicord 1.0.29 is out: auto-update is fixed (it was silently failing, which is why some of you were stuck on old versions), the update reminder now shows every launch until you update, and pranks you"
   },
-  "pranks": [],
-  "updatedAt": 1797639313820
+  "pranks": [
+    {
+      "kind": "uwu",
+      "duration": 20,
+      "id": "1797639322828:uwu",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797639322828
+    }
+  ],
+  "updatedAt": 1797639322963
 }
