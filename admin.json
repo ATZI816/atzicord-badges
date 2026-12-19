@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "physics",
+      "duration": 20,
+      "id": "1797639581365:physics",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797639581365
+    },
+    {
       "kind": "uwu",
       "duration": 20,
       "id": "1797639322828:uwu",
@@ -23,5 +32,5 @@
       "postedAt": 1797639322828
     }
   ],
-  "updatedAt": 1797639322963
+  "updatedAt": 1797639581469
 }
