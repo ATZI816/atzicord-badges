@@ -14,6 +14,18 @@
   },
   "pranks": [
     {
+      "kind": "fakeCall",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
+      "caption": "Pornelious Hubert",
+      "noAnswerS": 45,
+      "duration": 20,
+      "id": "1797714099875:fakeCall",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797714099875
+    },
+    {
       "kind": "uwu",
       "duration": 30,
       "id": "1797713843014:uwu",
@@ -54,18 +66,7 @@
       ],
       "waitUntilSeen": true,
       "postedAt": 1797705004987
-    },
-    {
-      "kind": "everyoneAtzi",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "Hi.",
-      "duration": 30,
-      "id": "1797642886212:everyoneAtzi",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797642886212
     }
   ],
-  "updatedAt": 1797713843214
+  "updatedAt": 1797714100000
 }
