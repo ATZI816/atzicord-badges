@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "phantomDings",
+      "duration": 20,
+      "id": "1797713567801:phantomDings",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797713567801
+    },
+    {
       "kind": "everyoneAtzi",
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
       "caption": "Hi",
@@ -56,18 +65,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797640165120
-    },
-    {
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "dork",
-      "duration": 20,
-      "id": "1797640048328:fakeCall",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797640048328
     }
   ],
-  "updatedAt": 1797713512021
+  "updatedAt": 1797713567913
 }
