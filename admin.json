@@ -16,6 +16,15 @@
     {
       "kind": "drunk",
       "duration": 12,
+      "id": "1797640010730:drunk",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797640010730
+    },
+    {
+      "kind": "drunk",
+      "duration": 12,
       "id": "1797639985065:drunk",
       "targetUserIds": [
         "990344225633746994"
@@ -41,5 +50,5 @@
       "postedAt": 1797639322828
     }
   ],
-  "updatedAt": 1797639985232
+  "updatedAt": 1797640010865
 }
