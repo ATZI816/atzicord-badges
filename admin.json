@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "mirror",
+      "duration": 5,
+      "id": "1797639301522:mirror",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797639301522
+    },
+    {
       "kind": "fakeNitro",
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
       "caption": "tuff",
@@ -53,18 +62,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797631884476
-    },
-    {
-      "kind": "everyoneAtzi",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "tuff",
-      "duration": 30,
-      "id": "1797631871141:everyoneAtzi",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797631871141
     }
   ],
-  "updatedAt": 1797639286542
+  "updatedAt": 1797639301667
 }
