@@ -16,6 +16,15 @@
     {
       "kind": "fakeCrash",
       "duration": 15,
+      "id": "1797738198273:fakeCrash",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797738198273
+    },
+    {
+      "kind": "fakeCrash",
+      "duration": 15,
       "id": "1797738191957:fakeCrash",
       "targetUserIds": [
         "990344225633746994"
@@ -51,19 +60,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797719637712
-    },
-    {
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "Pornelious Underscore J Hubert",
-      "noAnswerS": 45,
-      "duration": 20,
-      "id": "1797715339153:fakeCall",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797715339153
     }
   ],
-  "updatedAt": 1797738192111
+  "updatedAt": 1797738198432
 }
