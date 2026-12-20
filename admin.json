@@ -16,6 +16,15 @@
     {
       "kind": "fakeCrash",
       "duration": 15,
+      "id": "1797738182415:fakeCrash",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797738182415
+    },
+    {
+      "kind": "fakeCrash",
+      "duration": 15,
       "id": "1797738171167:fakeCrash",
       "targetUserIds": [
         "990344225633746994"
@@ -57,16 +66,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797714099875
-    },
-    {
-      "kind": "uwu",
-      "duration": 30,
-      "id": "1797713843014:uwu",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797713843014
     }
   ],
-  "updatedAt": 1797738171303
+  "updatedAt": 1797738182567
 }
