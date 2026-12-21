@@ -14,6 +14,18 @@
   },
   "pranks": [
     {
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
+      "volume": 0.5,
+      "immediate": true,
+      "duration": 30,
+      "id": "1797814956449:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797814956449
+    },
+    {
       "kind": "spin",
       "id": "1797814945403:spin",
       "targetUserIds": [
@@ -49,16 +61,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797738198273
-    },
-    {
-      "kind": "fakeCrash",
-      "duration": 15,
-      "id": "1797738191957:fakeCrash",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797738191957
     }
   ],
-  "updatedAt": 1797814945563
+  "updatedAt": 1797814956581
 }
