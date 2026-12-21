@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "drunk",
+      "duration": 12,
+      "id": "1797817709537:drunk",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797817709537
+    },
+    {
       "kind": "deepFried",
       "duration": 30,
       "id": "1797817704677:deepFried",
@@ -51,15 +60,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797814956449
-    },
-    {
-      "kind": "spin",
-      "id": "1797814945403:spin",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797814945403
     }
   ],
-  "updatedAt": 1797817704853
+  "updatedAt": 1797817709747
 }
