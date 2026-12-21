@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "deepFried",
+      "duration": 30,
+      "id": "1797817704677:deepFried",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797817704677
+    },
+    {
       "kind": "comicSans",
       "duration": 30,
       "id": "1797817698208:comicSans",
@@ -50,16 +59,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797814945403
-    },
-    {
-      "kind": "uwu",
-      "duration": 20,
-      "id": "1797814929705:uwu",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797814929705
     }
   ],
-  "updatedAt": 1797817698495
+  "updatedAt": 1797817704853
 }
