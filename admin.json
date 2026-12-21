@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "comicSans",
+      "duration": 30,
+      "id": "1797817698208:comicSans",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1797817698208
+    },
+    {
       "kind": "mirror",
       "duration": 10,
       "id": "1797817684370:mirror",
@@ -50,18 +59,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797814929705
-    },
-    {
-      "kind": "everyoneAtzi",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "Dork.",
-      "duration": 30,
-      "id": "1797738332426:everyoneAtzi",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797738332426
     }
   ],
-  "updatedAt": 1797817684539
+  "updatedAt": 1797817698495
 }
