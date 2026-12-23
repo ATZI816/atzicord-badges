@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "kind": "everyoneAtzi",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
+      "caption": "Hey.",
+      "duration": 15,
+      "id": "1798010250614:everyoneAtzi",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798010250614
+    },
+    {
       "kind": "fakeNitro",
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
       "caption": "tuff",
@@ -52,16 +63,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1798009827003
-    },
-    {
-      "kind": "physics",
-      "duration": 40,
-      "id": "1798009773388:physics",
-      "targetUserIds": [
-        "1076259275783032964"
-      ],
-      "postedAt": 1798009773388
     }
   ],
-  "updatedAt": 1798010220069
+  "updatedAt": 1798010250963
 }
