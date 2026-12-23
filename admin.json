@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "scaryMaze",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797378372627-bsdfgsdfkgf.gif",
+      "id": "1798010282227:scaryMaze",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798010282227
+    },
+    {
       "kind": "everyoneAtzi",
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
       "caption": "Hey.",
@@ -54,16 +63,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1798009948360
-    },
-    {
-      "kind": "uwu",
-      "duration": 22,
-      "id": "1798009827003:uwu",
-      "targetUserIds": [
-        "1076259275783032964"
-      ],
-      "postedAt": 1798009827003
     }
   ],
-  "updatedAt": 1798010250963
+  "updatedAt": 1798010282563
 }
