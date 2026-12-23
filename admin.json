@@ -17,6 +17,17 @@
       "kind": "fakeNitro",
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
       "caption": "tuff",
+      "duration": 12,
+      "id": "1798010219744:fakeNitro",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798010219744
+    },
+    {
+      "kind": "fakeNitro",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
+      "caption": "tuff",
       "duration": 25,
       "id": "1798010193004:fakeNitro",
       "targetUserIds": [
@@ -50,43 +61,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1798009773388
-    },
-    {
-      "id": "1797993993153:combo",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "kind": "combo",
-      "steps": [
-        {
-          "kind": "physics",
-          "duration": 20
-        },
-        {
-          "kind": "drunk",
-          "duration": 12
-        },
-        {
-          "kind": "deepFried",
-          "duration": 8
-        },
-        {
-          "kind": "everyoneAtzi",
-          "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-          "caption": "tuff",
-          "duration": 15
-        },
-        {
-          "kind": "uwu",
-          "duration": 20
-        },
-        {
-          "kind": "comicSans",
-          "duration": 15
-        }
-      ],
-      "postedAt": 1797993993153
     }
   ],
-  "updatedAt": 1798010193320
+  "updatedAt": 1798010220069
 }
