@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "gravity",
+      "duration": 20,
+      "id": "1798009948360:gravity",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798009948360
+    },
+    {
       "kind": "uwu",
       "duration": 22,
       "id": "1798009827003:uwu",
@@ -75,18 +84,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797993967760
-    },
-    {
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "tuff",
-      "duration": 20,
-      "id": "1797989217978:fakeCall",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797989217978
     }
   ],
-  "updatedAt": 1798009827333
+  "updatedAt": 1798009948753
 }
