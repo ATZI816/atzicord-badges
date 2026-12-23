@@ -14,6 +14,42 @@
   },
   "pranks": [
     {
+      "id": "1797993993153:combo",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "kind": "combo",
+      "steps": [
+        {
+          "kind": "physics",
+          "duration": 20
+        },
+        {
+          "kind": "drunk",
+          "duration": 12
+        },
+        {
+          "kind": "deepFried",
+          "duration": 8
+        },
+        {
+          "kind": "everyoneAtzi",
+          "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
+          "caption": "tuff",
+          "duration": 15
+        },
+        {
+          "kind": "uwu",
+          "duration": 20
+        },
+        {
+          "kind": "comicSans",
+          "duration": 15
+        }
+      ],
+      "postedAt": 1797993993153
+    },
+    {
       "kind": "shake",
       "duration": 4,
       "id": "1797993967760:shake",
@@ -53,16 +89,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1797828060345
-    },
-    {
-      "kind": "uwu",
-      "duration": 30,
-      "id": "1797817789906:uwu",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797817789906
     }
   ],
-  "updatedAt": 1797993968103
+  "updatedAt": 1797993993512
 }
