@@ -14,6 +14,17 @@
   },
   "pranks": [
     {
+      "kind": "fakeNitro",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
+      "caption": "tuff",
+      "duration": 25,
+      "id": "1798010193004:fakeNitro",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798010193004
+    },
+    {
       "kind": "gravity",
       "duration": 20,
       "id": "1798009948360:gravity",
@@ -75,16 +86,7 @@
         }
       ],
       "postedAt": 1797993993153
-    },
-    {
-      "kind": "shake",
-      "duration": 4,
-      "id": "1797993967760:shake",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1797993967760
     }
   ],
-  "updatedAt": 1798009948753
+  "updatedAt": 1798010193320
 }
