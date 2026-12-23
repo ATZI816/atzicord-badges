@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "uwu",
+      "duration": 22,
+      "id": "1798009827003:uwu",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798009827003
+    },
+    {
       "kind": "physics",
       "duration": 40,
       "id": "1798009773388:physics",
@@ -77,16 +86,7 @@
         "990344225633746994"
       ],
       "postedAt": 1797989217978
-    },
-    {
-      "kind": "physics",
-      "duration": 20,
-      "id": "1797828403549:physics",
-      "targetUserIds": [
-        "1076259275783032964"
-      ],
-      "postedAt": 1797828403549
     }
   ],
-  "updatedAt": 1798009773709
+  "updatedAt": 1798009827333
 }
