@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "physics",
+      "duration": 40,
+      "id": "1798009773388:physics",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798009773388
+    },
+    {
       "id": "1797993993153:combo",
       "targetUserIds": [
         "990344225633746994"
@@ -77,19 +86,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1797828403549
-    },
-    {
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/2cb3084ff28606b3771b082bd4e62d46.webp?size=240",
-      "caption": "Poop",
-      "noAnswerS": 37,
-      "duration": 20,
-      "id": "1797828060345:fakeCall",
-      "targetUserIds": [
-        "1076259275783032964"
-      ],
-      "postedAt": 1797828060345
     }
   ],
-  "updatedAt": 1797993993512
+  "updatedAt": 1798009773709
 }
