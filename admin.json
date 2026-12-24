@@ -14,6 +14,15 @@
   },
   "pranks": [
     {
+      "kind": "physics",
+      "duration": 20,
+      "id": "1798070737884:physics",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1798070737884
+    },
+    {
       "kind": "fakeCall",
       "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
       "caption": "Ballsack Jenkins",
@@ -60,19 +69,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798070618274
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
-      "volume": 0.75,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798070607417:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798070607417
     }
   ],
-  "updatedAt": 1798070696265
+  "updatedAt": 1798070738810
 }
