@@ -14,6 +14,18 @@
   },
   "pranks": [
     {
+      "kind": "fakeCall",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
+      "caption": "Ballsack Jenkins",
+      "noAnswerS": 45,
+      "duration": 20,
+      "id": "1798070695227:fakeCall",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1798070695227
+    },
+    {
       "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
       "volume": 0.75,
@@ -60,19 +72,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798070607417
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
-      "volume": 0.75,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798070588304:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798070588304
     }
   ],
-  "updatedAt": 1798070644735
+  "updatedAt": 1798070696265
 }
