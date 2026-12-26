@@ -15,6 +15,18 @@
   "pranks": [
     {
       "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
+      "volume": 0.65,
+      "immediate": true,
+      "duration": 30,
+      "id": "1798252718092:sound",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798252718092
+    },
+    {
+      "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
       "volume": 0.75,
       "immediate": true,
@@ -59,19 +71,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798148036807
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
-      "volume": 0.75,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798147648624:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798147648624
     }
   ],
-  "updatedAt": 1798249617777
+  "updatedAt": 1798252718252
 }
