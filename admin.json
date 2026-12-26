@@ -15,6 +15,18 @@
   "pranks": [
     {
       "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798269795966-2026-12-25-23-22-13.wav",
+      "volume": 0.11,
+      "immediate": true,
+      "duration": 30,
+      "id": "1798269966396:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1798269966396
+    },
+    {
+      "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798269900198-2026-12-25-23-24-00.wav",
       "volume": 0.15,
       "immediate": true,
@@ -60,19 +72,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798249617650
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.62,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798224690685:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798224690685
     }
   ],
-  "updatedAt": 1798269919646
+  "updatedAt": 1798269966539
 }
