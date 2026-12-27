@@ -2,6 +2,49 @@
   "formatVersion": 2,
   "badges": [
     {
+      "id": "1uxx1m2x",
+      "name": "Cute",
+      "description": "Cute",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/1uxx1m2x-ajt0q3.png",
+      "users": [
+        "991548880745402438"
+      ]
+    },
+    {
+      "id": "xe7oq5ba",
+      "name": "Early User",
+      "description": "Early User — via Replugged",
+      "image": "https://badges.equicord.org/public/badges/replugged/early.png",
+      "users": [
+        "991548880745402438"
+      ]
+    },
+    {
+      "id": "4dj8pzfb",
+      "name": "skull camel !",
+      "description": "skull camel !",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/4dj8pzfb-86gakr.png",
+      "users": [
+        "991548880745402438"
+      ]
+    },
+    {
+      "id": "ygqiv6zp",
+      "name": "Top 100",
+      "description": "Top 100",
+      "image": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/images/ygqiv6zp-1kqdfs3.gif",
+      "users": [
+        "991548880745402438"
+      ]
+    },
+    {
+      "id": "6zqtph8b",
+      "name": "(>_<)",
+      "description": "(>_<) — via BadgeVault",
+      "image": "https://gb.obamabot.me/ab8fb277e354e4a2490d261987f319565f1f9c84.gif",
+      "users": []
+    },
+    {
       "id": "uo8ikgpl",
       "name": "Snoozin",
       "description": "Snoozin",
