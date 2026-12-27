@@ -16,6 +16,18 @@
     {
       "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
+      "volume": 0.19,
+      "immediate": true,
+      "duration": 30,
+      "id": "1798344593025:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1798344593025
+    },
+    {
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
       "volume": 0.39,
       "immediate": true,
       "duration": 30,
@@ -60,19 +72,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798269919490
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
-      "volume": 0.5,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798252747552:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798252747552
     }
   ],
-  "updatedAt": 1798343061852
+  "updatedAt": 1798344593171
 }
