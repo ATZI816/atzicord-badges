@@ -17,6 +17,15 @@
   },
   "pranks": [
     {
+      "kind": "mirror",
+      "duration": 8,
+      "id": "1798362831954:mirror",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798362831955
+    },
+    {
       "kind": "physics",
       "duration": 28,
       "id": "1798362794763:physics",
@@ -56,19 +65,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798348860443
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
-      "volume": 0.19,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798344593025:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798344593025
     }
   ],
-  "updatedAt": 1798362795049
+  "updatedAt": 1798362832231
 }
