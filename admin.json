@@ -17,6 +17,17 @@
   },
   "pranks": [
     {
+      "kind": "everyoneAtzi",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
+      "caption": "fuck u",
+      "duration": 15,
+      "id": "1798362777621:everyoneAtzi",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798362777621
+    },
+    {
       "kind": "uwu",
       "duration": 20,
       "id": "1798362759036:uwu",
@@ -60,19 +71,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798343061697
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798269900198-2026-12-25-23-24-00.wav",
-      "volume": 0.25,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798312674756:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798312674756
     }
   ],
-  "updatedAt": 1798362759453
+  "updatedAt": 1798362777924
 }
