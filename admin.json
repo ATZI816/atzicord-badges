@@ -17,6 +17,15 @@
   },
   "pranks": [
     {
+      "kind": "uwu",
+      "duration": 20,
+      "id": "1798362759036:uwu",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798362759036
+    },
+    {
       "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
       "volume": 0.62,
@@ -63,19 +72,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798312674756
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798269795966-2026-12-25-23-22-13.wav",
-      "volume": 0.11,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798269966396:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798269966396
     }
   ],
-  "updatedAt": 1798348885226
+  "updatedAt": 1798362759453
 }
