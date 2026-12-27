@@ -1,9 +1,12 @@
 {
   "announcement": {
-    "id": "2026-12-15T23:29:04.594Z:can u dorks update to atzicord v1.0.21 ",
-    "title": "can u dorks update to atzicord v1.0.21 pls theres new features",
-    "body": "1.0.21: AtziCrypt, QuestOrbs, 20 new plugins, new badges.\n\nget it from github dorks",
-    "postedAt": "2026-12-15"
+    "id": "2026-12-27T05:21:25.093Z:yo fuc ku",
+    "title": "yo fuc ku",
+    "body": "",
+    "postedAt": "2026-12-27",
+    "targetUserIds": [
+      "990344225633746994"
+    ]
   },
   "revoked": [
     "1455374143007621364"
@@ -74,5 +77,5 @@
       "postedAt": 1798269966396
     }
   ],
-  "updatedAt": 1798348860594
+  "updatedAt": 1798348885226
 }
