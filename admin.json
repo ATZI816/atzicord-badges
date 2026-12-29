@@ -17,6 +17,15 @@
   },
   "pranks": [
     {
+      "kind": "gravity",
+      "duration": 8,
+      "id": "1798530262718:gravity",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798530262718
+    },
+    {
       "kind": "physics",
       "duration": 40,
       "id": "1798530196409:physics",
@@ -57,16 +66,7 @@
         "991548880745402438"
       ],
       "postedAt": 1798362831955
-    },
-    {
-      "kind": "physics",
-      "duration": 28,
-      "id": "1798362794763:physics",
-      "targetUserIds": [
-        "991548880745402438"
-      ],
-      "postedAt": 1798362794763
     }
   ],
-  "updatedAt": 1798530196541
+  "updatedAt": 1798530262897
 }
