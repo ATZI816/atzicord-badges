@@ -18,6 +18,18 @@
   "pranks": [
     {
       "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.67,
+      "immediate": true,
+      "duration": 30,
+      "id": "1798568960719:sound",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798568960719
+    },
+    {
+      "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
       "volume": 0.68,
       "immediate": true,
@@ -57,19 +69,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1798530064854
-    },
-    {
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
-      "caption": "dork333",
-      "noAnswerS": 30,
-      "duration": 20,
-      "id": "1798362862906:fakeCall",
-      "targetUserIds": [
-        "991548880745402438"
-      ],
-      "postedAt": 1798362862906
     }
   ],
-  "updatedAt": 1798530508494
+  "updatedAt": 1798568960939
 }
