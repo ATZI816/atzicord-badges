@@ -17,6 +17,15 @@
   },
   "pranks": [
     {
+      "kind": "physics",
+      "duration": 40,
+      "id": "1798530196409:physics",
+      "targetUserIds": [
+        "1076259275783032964"
+      ],
+      "postedAt": 1798530196409
+    },
+    {
       "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
       "volume": 0.75,
@@ -57,18 +66,7 @@
         "991548880745402438"
       ],
       "postedAt": 1798362794763
-    },
-    {
-      "kind": "everyoneAtzi",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
-      "caption": "fuck u",
-      "duration": 15,
-      "id": "1798362777621:everyoneAtzi",
-      "targetUserIds": [
-        "991548880745402438"
-      ],
-      "postedAt": 1798362777621
     }
   ],
-  "updatedAt": 1798530065007
+  "updatedAt": 1798530196541
 }
