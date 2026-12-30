@@ -17,6 +17,18 @@
   },
   "pranks": [
     {
+      "kind": "fakeCall",
+      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
+      "caption": "Pornelious Hubert",
+      "noAnswerS": 45,
+      "duration": 30,
+      "id": "1798607438258:fakeCall",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798607438258
+    },
+    {
       "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
       "volume": 0.67,
@@ -60,16 +72,7 @@
         "1076259275783032964"
       ],
       "postedAt": 1798530262718
-    },
-    {
-      "kind": "physics",
-      "duration": 40,
-      "id": "1798530196409:physics",
-      "targetUserIds": [
-        "1076259275783032964"
-      ],
-      "postedAt": 1798530196409
     }
   ],
-  "updatedAt": 1798568986119
+  "updatedAt": 1798607438486
 }
