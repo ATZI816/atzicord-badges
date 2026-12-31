@@ -18,6 +18,18 @@
   "pranks": [
     {
       "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
+      "volume": 0.75,
+      "immediate": true,
+      "duration": 30,
+      "id": "1798761339231:sound",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798761339231
+    },
+    {
+      "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
       "volume": 0.7,
       "immediate": true,
@@ -63,19 +75,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798680325350
-    },
-    {
-      "kind": "fakeCall",
-      "asset": "https://cdn.discordapp.com/avatars/279525668507615233/4d7e8481677305fbc2000e9a7392ae41.webp?size=240",
-      "caption": "Pornelious Hubert",
-      "noAnswerS": 45,
-      "duration": 30,
-      "id": "1798607438258:fakeCall",
-      "targetUserIds": [
-        "991548880745402438"
-      ],
-      "postedAt": 1798607438258
     }
   ],
-  "updatedAt": 1798692092997
+  "updatedAt": 1798761339365
 }
