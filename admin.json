@@ -19,6 +19,18 @@
     {
       "kind": "sound",
       "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
+      "volume": 0.7,
+      "immediate": true,
+      "duration": 30,
+      "id": "1798692092849:sound",
+      "targetUserIds": [
+        "990344225633746994"
+      ],
+      "postedAt": 1798692092849
+    },
+    {
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
       "volume": 0.61,
       "immediate": true,
       "duration": 30,
@@ -63,19 +75,7 @@
         "991548880745402438"
       ],
       "postedAt": 1798607438258
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797309025295-moto-acelerando-qthcahv.wav",
-      "volume": 0.67,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798568985869:sound",
-      "targetUserIds": [
-        "991548880745402438"
-      ],
-      "postedAt": 1798568985869
     }
   ],
-  "updatedAt": 1798692063634
+  "updatedAt": 1798692092997
 }
