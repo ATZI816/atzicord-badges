@@ -22,6 +22,18 @@
       "volume": 0.75,
       "immediate": true,
       "duration": 30,
+      "id": "1798783694276:sound",
+      "targetUserIds": [
+        "991548880745402438"
+      ],
+      "postedAt": 1798783694276
+    },
+    {
+      "kind": "sound",
+      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1798070554028-jump-scare-scream-r1wlub0.mp3",
+      "volume": 0.75,
+      "immediate": true,
+      "duration": 30,
       "id": "1798761339231:sound",
       "targetUserIds": [
         "991548880745402438"
@@ -63,19 +75,7 @@
         "990344225633746994"
       ],
       "postedAt": 1798682917771
-    },
-    {
-      "kind": "sound",
-      "asset": "https://raw.githubusercontent.com/ATZI816/atzicord-badges/main/pranks/1797308691113-tiny-fart-9uxrrxf.wav",
-      "volume": 0.63,
-      "immediate": true,
-      "duration": 30,
-      "id": "1798680325350:sound",
-      "targetUserIds": [
-        "990344225633746994"
-      ],
-      "postedAt": 1798680325350
     }
   ],
-  "updatedAt": 1798761339365
+  "updatedAt": 1798783694473
 }
